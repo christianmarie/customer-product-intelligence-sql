@@ -1,3 +1,15 @@
+/*
+Project: Customer & Product Intelligence
+Script: 01_data_validation.sql
+Author: Christian Gamble
+Database: PostgreSQL 18
+
+Purpose:
+Assess data completeness, uniqueness,
+referential integrity, and analytical readiness
+prior to conducting exploratory analysis.
+*/
+
 -- Record Counts 
 SELECT 
 	'dim_customers' AS table_name,

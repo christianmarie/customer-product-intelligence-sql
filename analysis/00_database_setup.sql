@@ -1,3 +1,13 @@
+/*
+Project: Customer & Product Intelligence
+Script: 01_database_setup.sql
+Author: Christian Gamble
+Database: PostgreSQL 18
+
+Purpose:
+Setup database and tables. 
+*/
+
 CREATE SCHEMA IF NOT EXISTS gold;
 
 CREATE TABLE gold.dim_customers (
