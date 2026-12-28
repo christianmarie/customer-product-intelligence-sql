@@ -12,6 +12,11 @@ recommended course of action.
 
 ## Business Context & Objective
 
+- Who are our highest-value customers?
+- Which products generate the most revenue?
+- Which markets and customer segments present growth opportunities?
+- Where should we focus our commercial resources?
+
 - Business background:
 - Key stakeholder(s):
 - Business problem:
@@ -27,10 +32,15 @@ recommended course of action.
 
 ### Data Source
 
-- Source:
-- Description:
-- Time period:
-- Data quality considerations:
+The analysis uses a relational sales dataset consisting of three tables organized within a star schema: customer demographics, product information, and sales transactions. The dataset contains 60,398 sales records, representing 27,659 unique orders, 18,484 customers, and 130 purchased products across a catalog of 295 product records.
+
+Recorded order dates span December 29, 2010, through January 28, 2014.
+
+The data was imported into PostgreSQL and subjected to preliminary validation to assess record counts, key uniqueness, completeness, and referential integrity across the three tables.
+
+Validation identified no duplicate dimension keys, unmatched customer or product keys, or missing values in critical sales measures. However, 19 sales records (0.03%) were missing order dates.
+
+These records are retained for non-temporal analysis and excluded from analyses requiring an order date. Partial reporting periods are also considered when evaluating revenue trends and year-over-year performance.
 
 ### Analytical Approach
 
